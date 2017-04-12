@@ -15,7 +15,7 @@ _Computational Physics_, Chapter 22 contains all of the algorithms used thus far
 ![initial localization](http://mathurl.com/mgjmlrg.png)
 
 
-The above equation can be used to set our wavepacket initial conditions across the 2D (and later 3D) lattice we're going to simulate the wavepacket in. It should be noted that the book is using atomic units for convenience, as should we. H_bar = 1 in this basis, for example. Our initial 2D box should be about 5.2 Angstroms length on each side for easy comparison.
+The above equation can be used to set our wavepacket initial conditions across the 2D (and later 3D) lattice we're going to simulate the wavepacket in. It should be noted that the book is using atomic units for convenience, as should we. H_bar = 1 in this basis, for example. Our initial 2D box should be about 5.3 Angstroms length on each side for easy comparison.
 
 To update the wavepacket's unusual waveform, we'll need to 'leapfrog' between updating the Real and Imaginary parts. Both parts can be separately used to calculate the probability later, so we should be good with either.
 
