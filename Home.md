@@ -4,7 +4,7 @@
 
 Initial Homepage to get us started.  
 
-[[Resources|Resources]]
+[[Resources|Resources]]  
 [[Dependencies|Dependencies]]
 
 Still need to create a page for:  
