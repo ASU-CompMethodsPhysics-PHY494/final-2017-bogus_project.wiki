@@ -3,5 +3,5 @@
 ### Home Page
 
 [[Resources|Resources]]  
-[[Dependencies|Dependencies]]
+[[Dependencies|Dependencies]]  
 [[Design|Design]]
