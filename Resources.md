@@ -20,7 +20,7 @@ The above equation can be used to set our wavepacket initial conditions across t
 To update the wavepacket's unusual waveform, we'll need to 'leapfrog' between updating the Real and Imaginary parts. Both parts can be separately used to calculate the probability later, so we should be good with either.
 
 
-![update position](http://mathurl.com/m8vhdjy.png)  
+![update position](http://mathurl.com/mavzhbz.png)  
 
 ![alpha](http://mathurl.com/kqkhns9.png)
 
