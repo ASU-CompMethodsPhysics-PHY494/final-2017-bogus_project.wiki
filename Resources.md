@@ -40,7 +40,7 @@ And there you go! Now we plot.
 
 Just in case we can't get the 'leapfrog' algorithm to work, we can individually calculate each axis with these:
 
-![backup thing](http://mathurl.com/k8rlneu.png)  
+![backup thing](http://mathurl.com/k4qx4er.png)  
 
 ![alpha](http://mathurl.com/kqkhns9.png)
 
